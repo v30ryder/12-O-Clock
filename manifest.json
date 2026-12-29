@@ -1,0 +1,32 @@
+{
+  "name": "12 O'Clock",
+  "short_name": "12 O'Clock",
+  "description": "Hold wheelies, outrun the cops, build your bike.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "background_color": "#ffd21a",
+  "theme_color": "#ffd21a",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
